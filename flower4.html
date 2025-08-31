@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+            .flower-container {
+        position: relative; /* Allows absolute positioning of petals */
+        width: 200px; /* Adjust size as needed */
+        height: 200px;
+        display: flex; /* Helps center the flower */
+        justify-content: center;
+        align-items: center;
+    }
+
+    .flower-center {
+        width: 50px;
+        height: 50px;
+        background-color: yellow; /* Color of the flower center */
+        border-radius: 50%; /* Makes it circular */
+        position: relative; /* Or absolute, depending on layout */
+        z-index: 2; /* Ensures it's above petals */
+    }
+        .petal {
+        width: 80px; /* Adjust petal size */
+        height: 40px;
+        background-color: pink; /* Color of the petals */
+        border-radius: 50%; /* Makes petals rounded */
+        position: absolute; /* Position relative to flower-container */
+        transform-origin: 50% 100%; /* Pivot point for rotation */
+        z-index: 1; /* Ensures petals are behind the center */
+    }
+        .petal-1 {
+        transform: rotate(0deg) translate(0, -50px); /* Adjust translation for distance from center */
+    }
+
+    .petal-2 {
+        transform: rotate(45deg) translate(0, -50px);
+    }
+
+    .petal-3 {
+        transform: rotate(90deg) translate(0, -50px);
+    }
+    /* Continue for all petals, incrementing the rotation angle */
+    </style>
+</head>
+<body>
+        <div class="flower-container">
+        <!-- Petals and center will go here -->
+    </div>
+        <div class="flower-center"></div>
+            <div class="petal petal-1"></div>
+    <div class="petal petal-2"></div>
+    <!-- Add more petals as needed -->
+</body>
+</html>
